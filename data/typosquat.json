@@ -1,0 +1,154 @@
+{
+ "version": 4,
+ "note": "Tables from dnstwist (github.com/elceef/dnstwist, Apache-2.0). Short word list for this repo.",
+ "qwerty": {
+  "1": "2q",
+  "2": "3wq1",
+  "3": "4ew2",
+  "4": "5re3",
+  "5": "6tr4",
+  "6": "7yt5",
+  "7": "8uy6",
+  "8": "9iu7",
+  "9": "0oi8",
+  "0": "po9",
+  "q": "12wa",
+  "w": "3esaq2",
+  "e": "4rdsw3",
+  "r": "5tfde4",
+  "t": "6ygfr5",
+  "y": "7uhgt6",
+  "u": "8ijhy7",
+  "i": "9okju8",
+  "o": "0plki9",
+  "p": "lo0",
+  "a": "qwsz",
+  "s": "edxzaw",
+  "d": "rfcxse",
+  "f": "tgvcdr",
+  "g": "yhbvft",
+  "h": "ujnbgy",
+  "j": "ikmnhu",
+  "k": "olmji",
+  "l": "kop",
+  "z": "asx",
+  "x": "zsdc",
+  "c": "xdfv",
+  "v": "cfgb",
+  "b": "vghn",
+  "n": "bhjm",
+  "m": "njk"
+ },
+ "glyphsAscii": {
+  "0": [
+   "o"
+  ],
+  "1": [
+   "l",
+   "i"
+  ],
+  "3": [
+   "8"
+  ],
+  "6": [
+   "9"
+  ],
+  "8": [
+   "3"
+  ],
+  "9": [
+   "6"
+  ],
+  "b": [
+   "d",
+   "lb"
+  ],
+  "c": [
+   "e"
+  ],
+  "d": [
+   "b",
+   "cl",
+   "dl"
+  ],
+  "e": [
+   "c"
+  ],
+  "g": [
+   "q"
+  ],
+  "h": [
+   "lh"
+  ],
+  "i": [
+   "1",
+   "l"
+  ],
+  "k": [
+   "lc"
+  ],
+  "l": [
+   "1",
+   "i"
+  ],
+  "m": [
+   "n",
+   "nn",
+   "rn"
+  ],
+  "n": [
+   "m",
+   "r"
+  ],
+  "o": [
+   "0"
+  ],
+  "q": [
+   "g"
+  ],
+  "u": [
+   "v"
+  ],
+  "v": [
+   "u"
+  ],
+  "w": [
+   "vv"
+  ]
+ },
+ "multiGlyphs": [
+  [
+   "rn",
+   "m"
+  ],
+  [
+   "cl",
+   "d"
+  ],
+  [
+   "vv",
+   "w"
+  ],
+  [
+   "nn",
+   "m"
+  ]
+ ],
+ "words": [
+  "access",
+  "account",
+  "alert",
+  "app",
+  "apps",
+  "auth",
+  "bank",
+  "banking",
+  "block",
+  "bonus",
+  "branch",
+  "cancel"
+ ],
+ "chars": "abcdefghijklmnopqrstuvwxyz0123456789-",
+ "vowels": "aeiou",
+ "shortLabelMax": 3
+}

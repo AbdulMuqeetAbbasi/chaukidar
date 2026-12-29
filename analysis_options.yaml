@@ -1,0 +1,12 @@
+include: package:lints/recommended.yaml
+
+analyzer:
+  exclude:
+    - samples/**
+
+linter:
+  rules:
+    curly_braces_in_flow_control_structures: false
+    prefer_final_locals: true
+    cancel_subscriptions: true
+    close_sinks: true
